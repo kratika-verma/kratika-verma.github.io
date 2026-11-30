@@ -115,21 +115,98 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
-      font-size: 12px;
-      letter-spacing: 0.12em;
+      gap: 12px;
+      font-size: 11px;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
+      flex-wrap: nowrap;
+    }
+
+    header.nav > a {
+      flex-shrink: 0;
+      font-weight: 600;
     }
 
     header.nav a {
-      color: var(--muted);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    header.nav a:hover { color: var(--clay); }
+
+    .links {
+      display: flex;
+      gap: clamp(8px, 1vw, 14px);
+      flex-wrap: nowrap;
+      justify-content: flex-end;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      white-space: nowrap;
+    }
+
+    .links::-webkit-scrollbar { display: none; }
+
+    .blog-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin: 12px 0 8px;
+      padding: 12px 0;
+      border-top: 1px solid rgba(255, 248, 239, 0.14);
+      border-bottom: 1px solid rgba(255, 248, 239, 0.14);
+      font-size: 13px;
+    }
+
+    .blog-bar-label {
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--clay);
+    }
+
+    .blog-bar a {
+      font-weight: 600;
+      color: var(--ink);
       text-decoration: none;
     }
 
-    header.nav a { color: var(--ink); }
-    header.nav a:hover { color: var(--clay); }
+    .blog-bar a:hover { color: var(--clay); }
 
-    .links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .blog-bar-note {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .blog-list { display: flex; flex-direction: column; gap: 12px; }
+
+    .blog-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 16px 18px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 248, 239, 0.14);
+      background: rgba(0, 0, 0, 0.22);
+    }
+
+    .blog-card h3 { margin: 0; font-size: 16px; }
+    .blog-card p { margin: 4px 0 0; font-size: 14px; }
+
+    .blog-card a.platform {
+      font-weight: 600;
+      color: var(--clay);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+
+    .blog-card a.platform:hover { color: var(--ink); }
 
     .hero-copy { display: flex; flex-direction: column; justify-content: center; }
 
@@ -369,6 +446,12 @@
       </nav>
     </header>
 
+    <div class="blog-bar">
+      <span class="blog-bar-label">Blog</span>
+      <a href="https://medium.com/@kratikaverma979" target="_blank" rel="noreferrer">Medium — @kratikaverma979</a>
+      <span class="blog-bar-note">More writing platforms can be added here later.</span>
+    </div>
+
     <main id="top" class="hero">
       <div class="hero-copy">
         <div class="kicker">
@@ -485,14 +568,22 @@
 
     <section id="blog">
       <h2>Blog</h2>
-      <article class="row">
-        <div class="when">Medium</div>
-        <div>
-          <h3>Writing &amp; reflections</h3>
-          <p>Articles on public health, disaster studies, and field experiences.</p>
-          <p><a class="quiet" href="https://medium.com/@kratikaverma979" target="_blank" rel="noreferrer">medium.com/@kratikaverma979</a></p>
-        </div>
-      </article>
+      <div class="blog-list">
+        <article class="blog-card">
+          <div>
+            <h3>Medium</h3>
+            <p>Writing on public health, disaster studies, and field experiences.</p>
+          </div>
+          <a class="platform" href="https://medium.com/@kratikaverma979" target="_blank" rel="noreferrer">Read on Medium</a>
+        </article>
+        <article class="blog-card">
+          <div>
+            <h3>More soon</h3>
+            <p>Space reserved for Substack, personal blog, or other platforms.</p>
+          </div>
+          <span class="blog-bar-note">Add link when ready</span>
+        </article>
+      </div>
     </section>
 
     <section id="conferences">
