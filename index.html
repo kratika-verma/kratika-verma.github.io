@@ -4,25 +4,51 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kratika Verma — Research Scholar</title>
-  <meta name="description" content="Kratika Verma — research scholar in public health at NIHFW. Geography, disaster studies, women's health in drought settings of Bundelkhand." />
+  <meta name="description" content="Kratika Verma — research scholar in public health at NIHFW. Geography, disaster studies, and women's health in drought settings of Bundelkhand. Medium blog." />
+  <link rel="canonical" href="https://kratika-verma.github.io/" />
+  <link rel="me" href="https://medium.com/@kratikaverma979" />
   <meta name="author" content="Kratika Verma" />
   <meta name="theme-color" content="#1a1410" />
-  <link rel="canonical" id="canonical" href="" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="Kratika Verma" />
   <meta property="og:title" content="Kratika Verma — Research Scholar" />
-  <meta property="og:description" content="Public health · Geography · Disaster studies. NIHFW, New Delhi." />
-  <meta property="og:image" id="ogImage" content="og-card.png" />
+  <meta property="og:description" content="Research scholar, NIHFW · Geography · Public health · Disaster studies · Women's health in drought, Bundelkhand · medium.com/@kratikaverma979" />
+  <meta property="og:url" content="https://kratika-verma.github.io/" />
+  <meta property="og:image" content="https://kratika-verma.github.io/og-card.png" />
+  <meta property="og:image:secure_url" content="https://kratika-verma.github.io/og-card.png" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:url" id="ogUrl" content="" />
+  <meta property="og:image:alt" content="Kratika Verma, research scholar in public health, geography, and disaster studies at NIHFW." />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Kratika Verma — Research Scholar" />
-  <meta name="twitter:description" content="Public health · Geography · Disaster studies. NIHFW, New Delhi." />
-  <meta name="twitter:image" id="twitterImage" content="og-card.png" />
+  <meta name="twitter:description" content="Research scholar, NIHFW · Geography · Public health · Disaster studies · Women's health in drought, Bundelkhand." />
+  <meta name="twitter:image" content="https://kratika-verma.github.io/og-card.png" />
+  <meta name="twitter:image:alt" content="Kratika Verma, research scholar in public health, geography, and disaster studies at NIHFW." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "Kratika Verma — Research Scholar",
+    "url": "https://kratika-verma.github.io/",
+    "description": "Research scholar in public health at NIHFW. Geography, disaster studies, women's health in Bundelkhand.",
+    "primaryImageOfPage": "https://kratika-verma.github.io/og-card.png",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Kratika Verma",
+      "jobTitle": "Research Scholar, Public Health",
+      "url": "https://kratika-verma.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/kratika-verma-721402219",
+        "https://medium.com/@kratikaverma979"
+      ]
+    }
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -225,13 +251,60 @@
     p { color: var(--muted); margin-top: 6px; }
     .place { color: var(--ink); font-weight: 500; }
 
-    #contact p { font-size: 18px; color: var(--ink); font-weight: 500; }
+    #contact .contact-block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+      max-width: 520px;
+    }
 
-    .contact-row {
+    #contact .contact-line {
       display: flex;
       align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    #contact .contact-line p {
+      margin: 0;
+      font-size: 18px;
+      color: var(--ink);
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    #contact .contact-detail {
+      margin: 0;
+      font-size: 16px;
+      color: var(--muted);
+    }
+
+    .glimpse-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 8px;
+    }
+
+    .glimpse-grid figure {
+      margin: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 248, 239, 0.12);
+      background: rgba(0, 0, 0, 0.25);
+    }
+
+    .glimpse-grid img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .glimpse-grid figcaption {
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
     }
 
     footer {
@@ -271,11 +344,6 @@
 
     a.quiet { color: var(--clay); }
 
-    #lens .lens-note {
-      max-width: 560px;
-      color: var(--muted);
-    }
-
     @media (max-width: 860px) {
       .row { grid-template-columns: 1fr; gap: 4px; }
       .page { padding: 18px 16px 80px; }
@@ -295,12 +363,13 @@
         <a href="#education">Education</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
+        <a href="#blog">Blog</a>
         <a href="#conferences">Conferences</a>
         <a href="#lectures">Lectures</a>
         <a href="#workshops">Workshops</a>
         <a href="#extra">Extra</a>
         <a href="#contact">Contact</a>
-        <a href="#lens">Lens</a>
+        <a href="#glimpse">Glimpse</a>
       </nav>
     </header>
 
@@ -321,13 +390,18 @@
                 <path d="M4 7l8 6 8-6"></path>
               </svg>
             </a>
-            <a class="icon" href="https://www.linkedin.com/in/kratika-verma-721402219" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M4.7 3.3A2.2 2.2 0 1 0 4.7 7.7 2.2 2.2 0 0 0 4.7 3.3zM3 9h3.4v12H3zM10 9h3.3v1.7h.05c.46-.87 1.58-1.8 3.25-1.8 3.48 0 4.12 2.29 4.12 5.27V21H17.3v-5.3c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.37-2.03 2.79V21H10z"></path>
-              </svg>
-            </a>
-          </div>
+          <a class="icon" href="https://www.linkedin.com/in/kratika-verma-721402219" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M4.7 3.3A2.2 2.2 0 1 0 4.7 7.7 2.2 2.2 0 0 0 4.7 3.3zM3 9h3.4v12H3zM10 9h3.3v1.7h.05c.46-.87 1.58-1.8 3.25-1.8 3.48 0 4.12 2.29 4.12 5.27V21H17.3v-5.3c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.37-2.03 2.79V21H10z"></path>
+            </svg>
+          </a>
+          <a class="icon" href="https://medium.com/@kratikaverma979" target="_blank" rel="noreferrer" aria-label="Medium blog">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M13.404 3.312 24 12.18l-10.596 8.868-5.712-4.764V3.312h5.712zm-7.2 0v13.452L0 12.18 6.204 3.312zm0 16.904v-1.89l5.712 4.764L17.628 20.4v1.89L11.916 24 6.204 20.216z"></path>
+            </svg>
+          </a>
         </div>
+      </div>
       </div>
     </main>
 
@@ -409,6 +483,18 @@
           <h3>Indian rural development: a review of technology and society</h3>
           <p>Verma, Ravindra, Kratika Verma, Jahanvi Verma, Tanya Singh, and Prakash Bisen. <em>SN Social Sciences</em>.</p>
           <p><a class="quiet" href="https://doi.org/10.1007/s43545-024-00831-x" target="_blank" rel="noreferrer">10.1007/s43545-024-00831-x</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section id="blog">
+      <h2>Blog</h2>
+      <article class="row">
+        <div class="when">Medium</div>
+        <div>
+          <h3>Writing &amp; reflections</h3>
+          <p>Articles on public health, disaster studies, and field experiences.</p>
+          <p><a class="quiet" href="https://medium.com/@kratikaverma979" target="_blank" rel="noreferrer">medium.com/@kratikaverma979</a></p>
         </div>
       </article>
     </section>
@@ -512,9 +598,8 @@
 
     <section id="contact">
       <h2>Contact</h2>
-      <article class="row">
-        <div class="when">Reach</div>
-        <div class="contact-row">
+      <div class="contact-block">
+        <div class="contact-line">
           <a class="icon" href="mailto:kratikaverma979@gmail.com" aria-label="Email">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2"></rect>
@@ -526,14 +611,62 @@
               <path d="M4.7 3.3A2.2 2.2 0 1 0 4.7 7.7 2.2 2.2 0 0 0 4.7 3.3zM3 9h3.4v12H3zM10 9h3.3v1.7h.05c.46-.87 1.58-1.8 3.25-1.8 3.48 0 4.12 2.29 4.12 5.27V21H17.3v-5.3c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.37-2.03 2.79V21H10z"></path>
             </svg>
           </a>
-          <p>+91 84357 48308 · Gwalior &amp; New Delhi</p>
+          <a class="icon" href="https://medium.com/@kratikaverma979" target="_blank" rel="noreferrer" aria-label="Medium blog">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M13.404 3.312 24 12.18l-10.596 8.868-5.712-4.764V3.312h5.712zm-7.2 0v13.452L0 12.18 6.204 3.312zm0 16.904v-1.89l5.712 4.764L17.628 20.4v1.89L11.916 24 6.204 20.216z"></path>
+            </svg>
+          </a>
+          <p>+91 84357 48308</p>
         </div>
-      </article>
+        <p class="contact-detail">
+          <a class="quiet" href="mailto:kratikaverma979@gmail.com">kratikaverma979@gmail.com</a>
+          ·
+          <a class="quiet" href="https://medium.com/@kratikaverma979" target="_blank" rel="noreferrer">Medium blog</a>
+          · Gwalior &amp; New Delhi
+        </p>
+      </div>
     </section>
 
-    <section id="lens">
-      <h2>Through <span>my lens</span></h2>
-      <p class="lens-note">Event and field photographs will go here — send your pictures when you are ready.</p>
+    <section id="glimpse">
+      <h2>Glimpse</h2>
+      <div class="glimpse-grid">
+        <figure>
+          <img src="disaster-risk-reduction-training.jpeg" alt="Disaster risk reduction training" loading="lazy" />
+          <figcaption>Disaster risk reduction training</figcaption>
+        </figure>
+        <figure>
+          <img src="disaster-preparedness-work.jpeg" alt="Disaster preparedness work" loading="lazy" />
+          <figcaption>Disaster preparedness work</figcaption>
+        </figure>
+        <figure>
+          <img src="training-programme.jpeg" alt="Training programme" loading="lazy" />
+          <figcaption>Training programme</figcaption>
+        </figure>
+        <figure>
+          <img src="awareness-programme.jpeg" alt="Awareness programme" loading="lazy" />
+          <figcaption>Awareness programme</figcaption>
+        </figure>
+        <figure>
+          <img src="paper-presentation.jpeg" alt="Paper presentation" loading="lazy" />
+          <figcaption>Paper presentation</figcaption>
+        </figure>
+        <figure>
+          <img src="ai-in-public-health.jpeg" alt="AI in public health" loading="lazy" />
+          <figcaption>AI in public health</figcaption>
+        </figure>
+        <figure>
+          <img src="env_activism.png" alt="Environmental activism" loading="lazy" />
+          <figcaption>Environmental activism</figcaption>
+        </figure>
+        <figure>
+          <img src="img-9819.jpeg" alt="Campus and field" loading="lazy" />
+          <figcaption>Campus &amp; field</figcaption>
+        </figure>
+        <figure>
+          <img src="lens-through-1.jpg" alt="Field photograph" loading="lazy" />
+          <figcaption>Field</figcaption>
+        </figure>
+      </div>
     </section>
 
     <footer>
@@ -585,20 +718,6 @@
 
     timer = setInterval(advance, 3000);
 
-    (function setShareMeta() {
-      if (location.protocol === "file:") return;
-      const base = location.origin + location.pathname.replace(/[^/]+$/, "");
-      const page = location.href.split("#")[0];
-      const image = base + "og-card.png";
-      const canonical = document.getElementById("canonical");
-      if (canonical) canonical.href = page;
-      const ogUrl = document.getElementById("ogUrl");
-      if (ogUrl) ogUrl.content = page;
-      ["ogImage", "twitterImage"].forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.setAttribute("content", image);
-      });
-    })();
   </script>
 </body>
 </html>
