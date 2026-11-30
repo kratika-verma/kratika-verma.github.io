@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>OG Card</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      font-family: "DM Sans", system-ui, sans-serif;
+      background: #0b0b0b;
+      color: #f5f2ec;
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(900px 500px at 75% 50%, rgba(255, 194, 122, 0.12), transparent 60%),
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: auto, 56px 56px, 56px 56px;
+    }
+    .card {
+      position: relative;
+      z-index: 1;
+      width: 1200px;
+      height: 630px;
+      padding: 56px 64px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 40px;
+    }
+  .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #b0aaa2;
+      margin-bottom: 22px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #ffc27a;
+      box-shadow: 0 0 12px rgba(255, 194, 122, 0.65);
+    }
+    h1 {
+      font-size: 62px;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      font-weight: 600;
+    }
+    .role {
+      margin-top: 14px;
+      font-size: 28px;
+      color: #cfc7bc;
+      font-weight: 500;
+    }
+    .bio {
+      margin-top: 28px;
+      max-width: 560px;
+      font-size: 22px;
+      line-height: 1.55;
+      color: #a39e95;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 36px;
+    }
+    .tag {
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.04);
+      font-size: 15px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #ece6dc;
+    }
+    .orb {
+      width: 360px;
+      height: 360px;
+      margin: 0 auto;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: radial-gradient(circle at 35% 35%, rgba(255,194,122,0.18), rgba(10,10,10,0.85) 58%);
+      position: relative;
+      box-shadow: inset 0 0 60px rgba(0,0,0,0.5);
+    }
+    .orb span {
+      position: absolute;
+      font-size: 14px;
+      letter-spacing: 0.12em;
+      color: #8f8a83;
+      text-transform: uppercase;
+    }
+    .orb span:nth-child(1) { top: 28%; left: 12%; }
+    .orb span:nth-child(2) { top: 18%; right: 10%; }
+    .orb span:nth-child(3) { bottom: 28%; left: 8%; }
+    .orb span:nth-child(4) { bottom: 20%; right: 12%; }
+    .orb span:nth-child(5) { top: 50%; right: -4%; color: #ffc27a; }
+    .orb span:nth-child(6) { top: 50%; left: -6%; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div>
+      <div class="badge"><span class="dot"></span> NIHFW · New Delhi</div>
+      <h1>KRATIKA<br />VERMA</h1>
+      <p class="role">Research Scholar · Public Health</p>
+      <p class="bio">Geography, disaster studies, and women’s health in drought settings of Bundelkhand. UGC NET · fieldwork · conferences.</p>
+      <div class="tags">
+        <span class="tag">Geography</span>
+        <span class="tag">Public health</span>
+        <span class="tag">Disaster studies</span>
+        <span class="tag">Bundelkhand</span>
+      </div>
+    </div>
+    <div class="orb" aria-hidden="true">
+      <span>JNU</span>
+      <span>UNITAR</span>
+      <span>NIDM</span>
+      <span>NIHFW</span>
+      <span>Miranda House</span>
+      <span>Field</span>
+    </div>
+  </div>
+</body>
+</html>
