@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Kratika Verma — Joint Ph.D. Research Scholar</title>
   <meta name="description" content="Kratika Verma — joint Ph.D. research scholar at JNU and NIHFW. Geography, disaster studies, and women's health in drought settings of Bundelkhand. Medium blog." />
   <link rel="canonical" href="https://kratika-verma.github.io/" />
@@ -66,7 +66,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
 
     body {
       font-family: "Sora", system-ui, sans-serif;
@@ -75,7 +75,9 @@
       min-height: 100vh;
       font-weight: 400;
       line-height: 1.65;
-      font-size: 16.5px;
+      font-size: clamp(15px, 2.5vw, 16.5px);
+      overflow-x: hidden;
+      -webkit-text-size-adjust: 100%;
     }
 
     .stage {
@@ -111,8 +113,13 @@
       position: relative;
       z-index: 1;
       max-width: 1080px;
+      width: 100%;
       margin: 0 auto;
-      padding: 28px 28px 96px;
+      padding:
+        max(20px, env(safe-area-inset-top))
+        max(20px, env(safe-area-inset-right))
+        max(88px, calc(72px + env(safe-area-inset-bottom)))
+        max(20px, env(safe-area-inset-left));
     }
 
     header.nav {
@@ -145,9 +152,13 @@
       flex-wrap: nowrap;
       justify-content: flex-end;
       overflow-x: auto;
+      overflow-y: hidden;
       scrollbar-width: none;
       -ms-overflow-style: none;
       white-space: nowrap;
+      max-width: min(72vw, 760px);
+      -webkit-overflow-scrolling: touch;
+      scroll-padding-inline: 8px;
     }
 
     .links::-webkit-scrollbar { display: none; }
@@ -392,12 +403,78 @@
       transform: scale(1.25);
     }
 
-    a.quiet { color: var(--clay); }
+    a.quiet { color: var(--clay); word-break: break-word; }
+
+    @media (max-width: 1180px) {
+      header.nav { font-size: 10px; letter-spacing: 0.05em; }
+      .links { max-width: min(68vw, 640px); }
+    }
 
     @media (max-width: 860px) {
-      .row { grid-template-columns: 1fr; gap: 4px; }
-      .page { padding: 18px 16px 80px; }
-      header.nav { align-items: flex-start; flex-direction: column; }
+      .veil {
+        background:
+          linear-gradient(180deg, rgba(8, 7, 6, 0.88) 0%, rgba(8, 7, 6, 0.5) 40%, rgba(8, 7, 6, 0.85) 100%),
+          linear-gradient(90deg, rgba(8, 7, 6, 0.75) 0%, rgba(8, 7, 6, 0.45) 100%);
+      }
+
+      .row { grid-template-columns: 1fr; gap: 4px; padding: 14px 10px; margin: 0; }
+      section { padding: 44px 0 4px; }
+
+      header.nav {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 10px;
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        padding: 10px 0 12px;
+        margin: -8px 0 6px;
+        background: linear-gradient(180deg, rgba(8, 7, 6, 0.94) 0%, rgba(8, 7, 6, 0.82) 85%, transparent 100%);
+        backdrop-filter: blur(8px);
+      }
+
+      .links {
+        max-width: 100%;
+        justify-content: flex-start;
+        width: 100%;
+        padding-bottom: 2px;
+      }
+
+      .hero {
+        min-height: min(88vh, 720px);
+        padding: 28px 0 40px;
+        max-width: 100%;
+      }
+
+      h1 { font-size: clamp(48px, 13vw, 80px); }
+      .meta { flex-direction: column; align-items: flex-start; gap: 12px; font-size: 15px; }
+      .glimpse-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      #contact .contact-line { flex-wrap: wrap; row-gap: 10px; }
+      #contact .contact-detail { font-size: 15px; line-height: 1.55; }
+      footer { flex-direction: column; gap: 8px; }
+      .dots {
+        right: max(14px, env(safe-area-inset-right));
+        bottom: max(14px, env(safe-area-inset-bottom));
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: clamp(40px, 15vw, 56px); }
+      .pill { font-size: 10px; padding: 5px 10px; letter-spacing: 0.06em; }
+      .glimpse-grid { grid-template-columns: 1fr; }
+      .blog-card { flex-direction: column; align-items: flex-start; }
+      .icon { width: 42px; height: 42px; }
+      section h2 { font-size: clamp(30px, 9vw, 40px); }
+    }
+
+    @media (min-width: 861px) and (max-width: 1024px) {
+      .page { padding-left: 22px; padding-right: 22px; }
+      .links { max-width: min(58vw, 520px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .slide { transition: opacity 0.01s linear; transform: none !important; }
+      html { scroll-behavior: auto; }
     }
   </style>
 </head>
