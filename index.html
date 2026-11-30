@@ -124,18 +124,43 @@
 
     header.nav {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: clamp(12px, 2vw, 20px);
       font-size: 11px;
       letter-spacing: 0.07em;
       text-transform: uppercase;
-      flex-wrap: nowrap;
     }
 
-    header.nav > a {
+    header.nav .brand {
       flex-shrink: 0;
-      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: clamp(14px, 1.4vw, 16px);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    header.nav .brand-mark {
+      position: relative;
+      width: 30px;
+      height: 30px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(255, 248, 239, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    header.nav .brand-mark::after {
+      content: "";
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--clay);
     }
 
     header.nav a {
@@ -148,20 +173,19 @@
 
     .links {
       display: flex;
-      gap: clamp(8px, 1vw, 14px);
-      flex-wrap: nowrap;
+      flex: 1 1 auto;
+      min-width: 0;
+      gap: clamp(6px, 0.9vw, 12px);
+      flex-wrap: wrap;
       justify-content: flex-end;
-      overflow-x: auto;
-      overflow-y: hidden;
-      scrollbar-width: none;
-      -ms-overflow-style: none;
-      white-space: nowrap;
-      max-width: min(72vw, 760px);
-      -webkit-overflow-scrolling: touch;
-      scroll-padding-inline: 8px;
+      align-content: center;
+      row-gap: 8px;
     }
 
-    .links::-webkit-scrollbar { display: none; }
+    .links a {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
 
     .blog-bar-note {
       color: var(--muted);
@@ -401,7 +425,6 @@
 
     @media (max-width: 1180px) {
       header.nav { font-size: 10px; letter-spacing: 0.05em; }
-      .links { max-width: min(68vw, 640px); }
     }
 
     @media (max-width: 860px) {
@@ -415,9 +438,8 @@
       section { padding: 44px 0 4px; }
 
       header.nav {
-        align-items: stretch;
-        flex-direction: column;
-        gap: 10px;
+        flex-wrap: nowrap;
+        align-items: center;
         position: sticky;
         top: 0;
         z-index: 5;
@@ -428,11 +450,18 @@
       }
 
       .links {
-        max-width: 100%;
+        flex-wrap: nowrap;
         justify-content: flex-start;
-        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        -webkit-overflow-scrolling: touch;
+        scroll-padding-inline: 8px;
         padding-bottom: 2px;
       }
+
+      .links::-webkit-scrollbar { display: none; }
 
       .hero {
         min-height: min(88vh, 720px);
@@ -462,7 +491,6 @@
 
     @media (min-width: 861px) and (max-width: 1024px) {
       .page { padding-left: 22px; padding-right: 22px; }
-      .links { max-width: min(58vw, 520px); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -478,7 +506,10 @@
   </div>
   <div class="page">
     <header class="nav">
-      <a href="#top">Kratika Verma</a>
+      <a class="brand" href="#top" aria-label="Kratika Verma">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>KV</span>
+      </a>
       <nav class="links">
         <a href="#education">Education</a>
         <a href="#research">Research</a>
